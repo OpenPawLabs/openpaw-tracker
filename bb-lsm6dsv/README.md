@@ -5,31 +5,36 @@ Our main OpenPaw trackers are a close variant of [Sorakage033's SlimeVR Cheeseca
 
 ### PCB Changes:
 
-1. The power switch on the PCB has been changed to a stronger version to prevent it easily breaking off with minimal force when assembling trackers. They are more expensive, but we believe are very worth the additional cost for the robustness they add!
-2. The USB-C port has been changed out for a light-blue variant to add to the "blueberry" asthetic.
-3. The battery connector has been changed to be JST-2.0mm connectors for consistency and compatibility with existing batteries on the market. On most (or hopefully all) boards that we sell it should come with a nice dark blue/purple JST connector to match the overall blueberry asthetic.
-4. You can now solder a battery directly on the bottom of the board to the new battery pads, this should make it simpler for first time solderer's to attach their own batteries that might not have JST connectors.
-5. Adjust pad & trace size for ground on TP4057 to improve heat dissipation to reduce the amount of heat generated when battery is very low on charge. We don't want you to burn your paws, but sadly were not able to fix this issue fully. In a later revision we plan to replace the TP4057 with a smarter switching charging chip to prevent the issue with excess voltage being dissipated as heat.
-6. Swapped out minor components that were low on stock to defaults that should always be in stock without any issues!
-7. Changed the soldermask to be cuter and to include a QRCode to take you directly to our documentation site explaining how to assemble/build the trackers!
-8. Removed the BMM350 Magnetometer & circuitry until a proper firmware can be designed that implements SoftFusion between the LSM6DSV and BMM350 Magnetometer for better sensor fusion. Until then we decided it was best to not leave unpopulated components on the board, but we will do our best to get the adjusted firmware into the main branch for SlimeVR!
-9. Likely a few others that I am forgetting here, but that should be the bulk of em!
+1. Added QMC6309 Magnetometer & removed BMM350 mag.
+2. Added ESD protection circuitry.
+3. Moved to 4 layer board with dedicated ground plane. Layer 3 is reserved for signal lines, Layer 4 is reserved for power traces.
+4. Reworked nearly all traces to dedicate more space for the Mag to prevent interference, reworked IMU circuit according to MEMS IMU guidelines.
+5. The power switch on the PCB has been changed to a significantly stronger version to prevent it easily breaking off with minimal force when assembling trackers.
+6. The USB-C port has been changed out for a light-blue variant to add to the "blueberry" asthetic.
+7. The battery connector has been changed to be JST-2.0mm connectors, it is now surface mount to prevent pins sticking through the PCB.
+8. Added battery pads to the bottom of the board for easy soldering.
+9. Reworked charging circuit for TP4057.
+10. Component repositioning & selection.
+11. Improved soldermask with better markings.
+12. Quite a few other changes not worth listing here.
 
 ### 3D Print file changes:
 
-We have painstakingly recreated CAD files for every 3d model so that you can modify them as you see fit should you want to! These closely match the original cases/mounts with a few key differences.
+We have painstakingly redesigned CAD files for every part of the tracker so that you can modify them as you see fit should you want to! These closely match the original cases/mounts with a few key differences. There are quite a few improvements made, here are some of the notable changes, some changes are not listed.
 
 Tracker Case:
 
-1. The default screw hole type has been changed to use "self-tapping" M2 screws to make assembly much more simple! You no longer need to use heat-set thread inserts or embed M2 nuts into the board/charging dock. This should provide the same security for mounting the boards without the hassle of previous methods!
-2. The slide mounts rail guides now have a deeper "clip" for more secure attachment.
-3. (pending) The top of the case has been adjusted to better show the charging LED status
+1. Reworked power switch size to prevent issues with the switch on the PCB clipping on the side of the case which used to cause it to occasionally break off. Simplifies assembly and reduces mistakes.
+2. The default screw hole type has been changed to use "self-tapping" M2 screws to make assembly much more simple! You no longer need to use heat-set thread inserts or embed M2 nuts into the board/charging dock. This should provide the same security for mounting the boards without the hassle of previous methods!
+3. The slide mounts rail guides now have a deeper "clip" for more secure attachment.
+4. Custom design for case lid that displays tracker mounting location with raised text, makes space for battery connector, has embedded holes to display charging status while still keeping the case sealed, includes a taper for easier insertion into the case to prevent issues with elephants foot.
 
 Charging Dock:
 
-1. The CAD model is configurable for 6, 8, and 10 tracker variants (10 tracker board file coming soon).
+1. The CAD model is configurable for 6, 8, and 10 tracker variants.
 2. Charging Dock base will no longer have print issues for the screw lips as they are now tapered to prevent printers extruding filament in mid-air.
 3. Charging dock top has been adjusted to use self-tapping screws the same as the Tracker case for simplified assembly!
+4. Additional space for PCB to prevent issues with dock PCB's not fitting in cases of miscalibrated printers, or if rails on assembled PCB leaves excess "breakaway" material on the edges.
 
 Slide Mounts:
 
