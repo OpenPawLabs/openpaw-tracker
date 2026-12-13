@@ -1,0 +1,71 @@
+{
+  "name": "PAW4_NOMAG_Cheesecake-Blueberry-LSM6DSV_JST2",
+  "owner_uuid": "24559207dc4847609e45eedc93fad4b6",
+  "creator_uuid": "24559207dc4847609e45eedc93fad4b6",
+  "created_at": "2026-11-20 16:34:41",
+  "updated_at": "2026-11-20 16:34:41",
+  "modifier_uuid": "24559207dc4847609e45eedc93fad4b6",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  },
+  "profile": {
+    "boards": {
+      "692eb5a4bc3640b7": {
+        "uuid": "692eb5a4bc3640b7",
+        "title": "LSM6DSV_QMC6309_JST2",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "616cf65ddf4a4144be4f857cccf9c74f": {
+        "uuid": "616cf65ddf4a4144be4f857cccf9c74f",
+        "name": "LSM6DSV_QMC6309",
+        "board": "692eb5a4bc3640b7",
+        "source": "",
+        "version": "1797035449184",
+        "updateTime": 1797035449184
+      }
+    },
+    "sheets": {
+      "2baca40a97be47cc94ced6ff9ee68c66": {
+        "uuid": "2baca40a97be47cc94ced6ff9ee68c66",
+        "title": "LSM6",
+        "schematic_uuid": "616cf65ddf4a4144be4f857cccf9c74f",
+        "zIndex": 1,
+        "version": "1797035449184",
+        "updateTime": 1797035449184
+      }
+    },
+    "pcbs": {
+      "abe369fb541d4845aa49804e58bcfdf5": {
+        "uuid": "abe369fb541d4845aa49804e58bcfdf5",
+        "title": "LSM6DSV_QMC6309",
+        "board": "692eb5a4bc3640b7",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797034919914",
+        "updateTime": 1797034919914
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "24559207dc4847609e45eedc93fad4b6"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  }
+}
